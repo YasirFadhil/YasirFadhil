@@ -1,27 +1,42 @@
 <div align="center">
-  <h1>Hi, I'm Yasir</h1>
+
+  <h1>Yasir</h1>
   <p>Distro Hopper</p>
-</div>
 
-<div align="center">
-  <a href="https://nixos.org/">
-    <img src="https://img.shields.io/badge/NixOS-5277C3?style=for-the-badge&logo=nixos&logoColor=white" alt="NixOS" />
+  <p>
+    <a href="https://nixos.org/">
+      <img src="https://img.shields.io/badge/NixOS-5277C3?style=flat-square&logo=nixos&logoColor=white" alt="NixOS" />
+    </a>
+    <a href="https://archlinux.org/">
+      <img src="https://img.shields.io/badge/Arch_Linux-1792D1?style=flat-square&logo=arch-linux&logoColor=white" alt="Arch Linux" />
+    </a>
+  </p>
+
+  <br />
+
+  <a href="https://open.spotify.com/user/p8cdamryhgaq77dttqt13vjtz">
+    <img
+      width="400"
+      src="https://serrspoti.vercel.app/api/orchestrator?v=2&compact=true"
+      alt="Currently playing on Spotify"
+    />
   </a>
-  <a href="https://archlinux.org/">
-    <img src="https://img.shields.io/badge/Arch_Linux-1792D1?style=for-the-badge&logo=arch-linux&logoColor=white" alt="Arch Linux" />
-  </a>
-</div>
-<br>
-<div align="center">
-  
-[![Spotify](https://serrspoti.vercel.app/api/orchestrator?v=2)](https://open.spotify.com/user/p8cdamryhgaq77dttqt13vjtz)
 
-</div>
+  <br />
+  <br />
 
-<!-- <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YasirFadhil&theme=github-compact&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=f0f6fc" alt="GitHub Contributions" />
-</div> -->
+  <img
+    width="100%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=YasirFadhil&theme=github-compact&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=f0f6fc"
+    alt="GitHub Activity Graph"
+  />
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/YasirFadhil/YasirFadhil/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
+  <br />
+
+  <img
+    width="100%"
+    src="https://raw.githubusercontent.com/YasirFadhil/YasirFadhil/output/github-contribution-grid-snake-dark.svg"
+    alt="GitHub Contribution Snake"
+  />
+
 </div>
