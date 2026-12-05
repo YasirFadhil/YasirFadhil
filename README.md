@@ -1,7 +1,7 @@
 <div align="center">
 
-  <h1>Yasir</h1>
-  <p>Distro Hopper</p>
+  <h1>Halo! / Hello!</h1>
+  <p>Welcome</p>
 
   <p>
     <a href="https://nixos.org/">
@@ -18,17 +18,19 @@
     <img
       width="400"
       src="https://serrspoti.vercel.app/api/orchestrator?v=2&compact=true"
-      alt="Currently playing on Spotify"
+      alt="Now Playing on Spotify"
     />
   </a>
 
   <br />
   <br />
 
+  <h3>My Activity</h3>
+
   <img
     width="100%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=YasirFadhil&theme=github-compact&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=f0f6fc"
-    alt="GitHub Activity Graph"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=YasirFadhil&theme=github-compact&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=f0f6fc"
+    alt="My GitHub Activity Graph"
   />
 
   <br />
@@ -36,7 +38,7 @@
   <img
     width="100%"
     src="https://raw.githubusercontent.com/YasirFadhil/YasirFadhil/output/github-contribution-grid-snake-dark.svg"
-    alt="GitHub Contribution Snake"
+    alt="My GitHub Contribution Snake"
   />
 
 </div>
