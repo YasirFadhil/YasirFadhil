@@ -35,10 +35,20 @@
 
   <br />
 
+  <picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/YasirFadhil/YasirFadhil/output/pacman-contribution-graph-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/YasirFadhil/YasirFadhil/output/pacman-contribution-graph.svg"
+  />
   <img
     width="100%"
-    src="https://raw.githubusercontent.com/YasirFadhil/YasirFadhil/output/github-contribution-grid-snake-dark.svg"
-    alt="My GitHub Contribution Snake"
+    alt="My Pac-Man Contribution Graph"
+    src="https://raw.githubusercontent.com/YasirFadhil/YasirFadhil/output/pacman-contribution-graph.svg"
   />
+</picture>
 
 </div>
